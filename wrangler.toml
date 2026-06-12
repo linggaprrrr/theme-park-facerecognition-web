@@ -1,0 +1,9 @@
+name = "photo-finder"
+pages_build_output_dir = "dist"
+
+[env.production.vars]
+# Set real values in the Cloudflare Pages dashboard → Settings → Environment Variables
+# VITE_API_BASE_URL = "https://your-api.example.com"
+# VITE_UNIT_NAME    = "Unit Name"
+# VITE_USE_MOCK     = "false"
+# VITE_WHATSAPP_NUMBER = "6281234567890"
